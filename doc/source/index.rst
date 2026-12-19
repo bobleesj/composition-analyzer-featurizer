@@ -119,7 +119,7 @@ There are two constraints. First, formulas of either **binary**, **ternary**, or
 5 Options provided in CAF App
 =============================
 
-The recommended way to generate features is using the `CAF interactive application <http://github.com/bobleesj/composition-analyzer-featurizer-app>`_. Beyond generating features from a list of formulas listed in an Excel file under the "Formula" column, there are other utility options that can help you filter, sort, and merge Excel files which are used for generating features and handling data.
+The recommended way to generate features is using the `CAF interactive application <https://github.com/EmilJaffal/composition-analyzer-featurizer-app>`_. Beyond generating features from a list of formulas listed in an Excel file under the "Formula" column, there are other utility options that can help you filter, sort, and merge Excel files which are used for generating features and handling data.
 
 .. image:: img/process-diagram.png
    :alt: process diagram

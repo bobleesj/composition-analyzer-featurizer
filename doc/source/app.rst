@@ -1,7 +1,7 @@
 How to use CAF App
 ==================
 
-The CAF App (`GitHub <https://github.com/bobleesj/composition-analyzer-featurizer-app>`_) offers a total of 5 options to help you analyze and manipulate chemical formulas. These options are designed to prepare a dataset for ML applications.
+The CAF App (`GitHub <https://github.com/EmilJaffal/composition-analyzer-featurizer-app>`_) offers a total of 5 options to help you analyze and manipulate chemical formulas. These options are designed to prepare a dataset for ML applications.
 
 .. note::
 
@@ -74,4 +74,4 @@ Example of ``feature_binary.xlsx``:
 
 **Option 5. Merge** - combine two Excel/CSV files based on the "Entry" column.
 
-This is useful when you want to enrich composition-based features from the CAF App output with structure-based features from the `SAF App <https://github.com/bobleesj/structure-analyzer-featurizer-app>`_.
+This is useful when you want to enrich composition-based features from the CAF App output with structure-based features from the `SAF App <https://github.com/EmilJaffal/structure-analyzer-featurizer-app>`_.
